@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+output/
+transcripts*.tar.gz
+makefun-keypair.json
+wallet.json
